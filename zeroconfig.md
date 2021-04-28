@@ -1,43 +1,21 @@
-zero-config是ServiceComb提供的轻量化服务中心  
-以支持在小规模的应用场景下，不必专门部署独立的服务中心（3 etcd、2 服务中心，至少5节点）
-
-zero-config支持多种工作模式：
-
-* local  
-  单机模式，没有实例动态发现能力  
-  所有的服务调用，都使用第三方服务机制处理
-* multicast  
-  使用UDP多播发送微服务注册信息  
-  适用于所有微服务实例都在同一个子网内的场景  
-  每个微服务实例都相当于是一个服务中心实例
-
-# 配置
-
-配置前缀： `servicecomb.service.zero-config`
-
-|配置项              |默认值      |含义                                    |
-|---                 |---         |---                                     |
-|enabled             |true        |是否使用zero-config服务中心功能         |
-|mode                |multicast   |工作模式，内置multicast和local模式      |
-|heartbeat.interval  |30s         |发送注册/心跳消息的间隔                 |
-|heartbeat.lost-times|3           |心跳丢失超过指定的次数，则删除相应的实例|
-|pull-interval       |3s          |consumer流程更新目标实例的间隔          |
-|multicast.address   |0.0.0.0:6666|UDP的本地bind地址<br><br>对于不允许bind 0.0.0.0的场景，需要修改本配置项<br>注意： 相应的网卡要打开UDP multicast功能|
-|multicast.group     |225.6.7.8   |UDP multicast多播group地址<br>根据标准，合法地址范围为(224.0.0.0, 239.255.255.255]<br><br>开发阶段<br>为避免不同开发人员之间产生环境互相干扰<br>可以各自设置不同的group地址|
-
-示例：
-
-```yaml
+Java Chassis是基于Open API的REST/RPC框架，在模型上和单纯的REST框架存在差异。Java Chassis提供两种模式匹配规则，第一种是基于REST的，第二种是基于RPC的。可以通过配置项：servicecomb.governance.{operation}.matchType 指定匹配规则，默认使用REST。比如：
 servicecomb:
-  service:
-    zero-config:
-      enable: true
-      mode: multicast
-      heartbeat:
-        interval: 30s
-        lost-times: 3
-      pull-interval: 3s
-      multicast:
-        address: 0.0.0.0:6666
-        group: 225.6.7.8
-```
+  governance:
+    matchType: rest # 设置全局默认是rest匹配模式
+    GovernanceEndpoint.helloRpc:
+      matchType: rpc # 设置服务端的接口helloRpc采用RPC匹配模式
+
+在REST匹配模式下， apiPath使用url， 比如：
+servicecomb:
+  matchGroup:
+    userLoginAction: |
+      matches:
+        - apiPath:
+            exact: "/user/login"
+在RPC匹配模式下, apiPath使用operation, 比如：
+servicecomb:
+  matchGroup:
+    userLoginAction: |
+      matches:
+        - apiPath:
+            exact: "UserSchema.login"对于服务端治理，比如限流，REST模式下从HTTP取header；对于客户端治理，比如重试，REST模式下从InvocationContext取header。
