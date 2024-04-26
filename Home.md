@@ -6,6 +6,7 @@
    * java-chassis: https://servicecomb.apache.org/references/java-chassis/zh_CN/
    * service-center: https://service-center.readthedocs.io/en/latest/
 4. JIRA和项目管理：https://issues.apache.org/jira/browse/ 。可以在这里提交issue和需求。
+5. [各版本对应的Netty、Vertx及SDK支持说明](third-version-support-descriptions)
 
 
 ## 提交 issues 注意事项

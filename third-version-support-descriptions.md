@@ -1,0 +1,82 @@
+表格为Spring Cloud Huawei历史各分支版本对应的Spring Boot、Spring Cloud、Servicecomb及JDK编译版本版本列表:
+
+| Servicecomb版本 | Vertx编译版本 | Netty编译版本     | JDK编译版本    |
+|---------------|-----------|---------------|------------|
+| 3.1.0         | 4.4.8     | 4.1.108.Final | OpenJDK 17 |
+| 3.0.2         | 4.4.4     | 4.1.106.Final | OpenJDK 17 |
+| 3.0.1         | 4.4.4     | 4.1.104.Final | OpenJDK 17 |
+| 3.0.0         | 4.4.4     | 4.1.101.Final | OpenJDK 17 |
+| 2.8.16        | 4.4.8     | 4.1.106.Final | OpenJDK 8  |
+| 2.8.15        | 4.4.4     | 4.1.87.Final  | OpenJDK 8  |
+| 2.8.14        | 4.4.4     | 4.1.87.Final  | OpenJDK 8  |
+| 2.8.13        | 4.4.4     | 4.1.87.Final  | OpenJDK 8  |
+| 2.8.12        | 4.4.4     | 4.1.87.Final  | OpenJDK 8  |
+| 2.8.11        | 4.4.4     | 4.1.87.Final  | OpenJDK 8  |
+| 2.8.10        | 4.4.4     | 4.1.87.Final  | OpenJDK 8  |
+| 2.8.9         | 4.4.1     | 4.1.87.Final  | OpenJDK 8  |
+| 2.8.8         | 4.4.1     | 4.1.87.Final  | OpenJDK 8  |
+| 2.8.7         | 4.4.1     | 4.1.87.Final  | OpenJDK 8  |
+| 2.8.6         | 4.3.7     | 4.1.87.Final  | OpenJDK 8  |
+| 2.8.5         | 4.3.7     | 4.1.87.Final  | OpenJDK 8  |
+| 2.8.4         | 4.3.7     | 4.1.86.Final  | OpenJDK 8  |
+| 2.8.3         | 4.3.4     | 4.1.85.Final  | OpenJDK 8  |
+| 2.8.2         | 4.3.4     | 4.1.84.Final  | OpenJDK 8  |
+| 2.8.1         | 4.3.4     | 4.1.84.Final  | OpenJDK 8  |
+| 2.8.0         | 4.3.3     | 4.1.82.Final  | OpenJDK 8  |
+| 2.7.10        | 4.3.3     | 4.1.81.Final  | OpenJDK 8  |
+| 2.7.9         | 4.3.3     | 4.1.79.Final  | OpenJDK 8  |
+| 2.7.8         | 4.3.3     | 4.1.79.Final  | OpenJDK 8  |
+| 2.7.6         | 4.2.7     | 4.1.79.Final  | OpenJDK 8  |
+| 2.7.5         | 4.2.7     | 4.1.78.Final  | OpenJDK 8  |
+| 2.7.4         | 4.2.7     | 4.1.77.Final  | OpenJDK 8  |
+| 2.7.3         | 4.2.7     | 4.1.74.Final  | OpenJDK 8  |
+| 2.7.1         | 4.1.7     | 4.1.72.Final  | OpenJDK 8  |
+| 2.7.0         | 4.1.7     | 4.1.72.Final  | OpenJDK 8  |
+| 2.6.3         | 4.1.7     | 4.1.72.Final  | OpenJDK 8  |
+| 2.6.0         | 4.1.5     | 4.1.68.Final  | OpenJDK 8  |
+| 2.5.2         | 4.1.2     | 4.1.67.Final  | OpenJDK 8  |
+| 2.5.1         | 4.1.2     | 4.1.67.Final  | OpenJDK 8  |
+| 2.5.0         | 4.1.1     | 4.1.66.Final  | OpenJDK 8  |
+| 2.3.6         | 4.1.1     | 4.1.66.Final  | OpenJDK 8  |
+| 2.3.5         | 4.1.1     | 4.1.66.Final  | OpenJDK 8  |
+| 2.3.3         | 4.1.1     | 4.1.66.Final  | OpenJDK 8  |
+| 2.3.2         | 3.9.4     | 4.1.59.Final  | OpenJDK 8  |
+| 2.3.0         | 3.9.4     | 4.1.59.Final  | OpenJDK 8  |
+| 2.2.4         | 3.9.4     | 4.1.59.Final  | OpenJDK 8  |
+| 2.2.3         | 3.9.4     | 4.1.59.Final  | OpenJDK 8  |
+| 2.2.2         | 3.9.4     | 4.1.59.Final  | OpenJDK 8  |
+| 2.2.1         | 3.9.4     | 4.1.59.Final  | OpenJDK 8  |
+| 2.2.0         | 3.9.4     | 4.1.59.Final  | OpenJDK 8  |
+| 2.1.6         | 3.9.4     | 4.1.47.Final  | OpenJDK 8  |
+| 2.1.5         | 3.9.4     | 4.1.47.Final  | OpenJDK 8  |
+| 2.1.3         | 3.9.4     | 4.1.47.FinalE | OpenJDK 8  |
+| 2.1.2         | 3.8.5     | 4.1.47.FinalE | OpenJDK 8  |
+| 2.1.1         | 3.8.5     | 4.1.47.FinalE | OpenJDK 8  |
+| 2.1.0         | 3.8.5     | 4.1.47.FinalE | OpenJDK 8  |
+| 2.0.2         | 3.8.3     | 4.1.47.Final  | OpenJDK 8  |
+| 2.0.1         | 3.8.3     | 4.1.45.Final  | OpenJDK 8  |
+| 2.0.0         | 3.8.3     | 4.1.45.Final  | OpenJDK 8  |
+| 1.3.11        | 3.9.11    | 4.1.74.Final  | OpenJDK 8  |
+| 1.3.10        | 3.9.11    | 4.1.74.Final  | OpenJDK 8  |
+| 1.3.9         | 3.9.11    | 4.1.74.Final  | OpenJDK 8  |
+| 1.3.8         | 3.9.11    | 4.1.74.Final  | OpenJDK 8  |
+| 1.3.7         | 3.9.11    | 4.1.74.Final  | OpenJDK 8  |
+| 1.3.6         | 3.9.8     | 4.1.67.Final  | OpenJDK 8  |
+| 1.3.5         | 3.9.8     | 4.1.67.Final  | OpenJDK 8  |
+| 1.3.3         | 3.9.8     | 4.1.66.Final  | OpenJDK 8  |
+| 1.3.2         | 3.9.4     | 4.1.47.Final  | OpenJDK 8  |
+| 1.3.1         | 3.8.3     | 4.1.47.Final  | OpenJDK 8  |
+| 1.3.0         | 3.6.3     | 4.1.31.Final  | OpenJDK 8  |
+| 1.2.0         | 3.6.2     | 4.1.28.Final  | OpenJDK 8  |
+| 1.1.0         | 3.5.3     | 4.1.24.Final  | OpenJDK 8  |
+| 1.0.0         | 3.5.0     | 4.1.24.Final  | OpenJDK 8  |
+| 1.0.0-m2      | 3.5.0     | 4.1.24.Final  | OpenJDK 8  |
+| 1.0.0-m1      | 3.5.0     | 4.1.17.Final  | OpenJDK 8  |
+| 0.5.0         | 3.5.0     | 4.1.5.Final   | OpenJDK 8  |
+| 0.4.0         | 3.3.3     | 4.1.5.Final   | OpenJDK 8  |
+| 0.3.0         | 3.3.3     | 4.1.5.Final   | OpenJDK 8  |
+| 0.2.0         | 3.3.3     | 4.1.5.Final   | OpenJDK 8  |
+| 0.1.0         | 3.3.3     | 4.1.5.Final   | OpenJDK 8  |
+
+
+
