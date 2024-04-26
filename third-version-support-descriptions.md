@@ -1,4 +1,4 @@
-表格为Spring Cloud Huawei历史各分支版本对应的Spring Boot、Spring Cloud、Servicecomb及JDK编译版本版本列表:
+表格为Servicecomb历史各分支版本对应的Netty、Vertx及JDK编译版本版本列表:
 
 | Servicecomb版本 | Vertx编译版本 | Netty编译版本     | JDK编译版本    |
 |---------------|-----------|---------------|------------|
